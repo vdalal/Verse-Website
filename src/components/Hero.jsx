@@ -20,7 +20,7 @@ export default function Hero() {
             display: 'flex',
             alignItems: 'center',
             overflow: 'hidden',
-            paddingTop: 'calc(var(--header-height) + 2rem)'
+            paddingTop: 'calc(var(--header-height) + 1rem)'
         }}>
             {/* Dynamic Background Elements */}
             <div className="animate-float" style={{
@@ -53,12 +53,12 @@ export default function Hero() {
                         The Future of Interface
                     </div>
 
-                    <h1 style={{ lineHeight: '1.1', marginBottom: '1rem' }}>
+                    <h1 style={{ lineHeight: '1.1', marginBottom: '0.75rem' }}>
                         The Next Era of Services.<br />
                         <span className="text-gradient">Intent-Driven. Context-Aware.</span>
                     </h1>
 
-                    <p style={{ fontSize: '1.25rem', maxWidth: '600px', marginBottom: '2rem', color: 'var(--color-text-dim)' }}>
+                    <p style={{ fontSize: '1.25rem', maxWidth: '600px', marginBottom: '1.5rem', color: 'var(--color-text-dim)' }}>
                         Verse is a protocol that enables a new class of software. We empower services to adapt instantly to your intent, delivering efficient outcomes without the friction of monolithic apps.
                     </p>
 

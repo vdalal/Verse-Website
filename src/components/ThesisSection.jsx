@@ -14,7 +14,7 @@ export default function ThesisSection() {
     return (
         <section id="vision" className="section" style={{ background: 'rgba(255,255,255,0.01)' }}>
             <div className="container">
-                <div className="grid-cols-auto" style={{ alignItems: 'start', gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))', gap: '3rem' }}>
+                <div className="grid-cols-auto" style={{ alignItems: 'start', gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))', gap: '2rem' }}>
 
                     <div>
                         <h2 className="fade-in-up">The Evolution of Software</h2>
@@ -28,11 +28,11 @@ export default function ThesisSection() {
                     </div>
 
                     <div className="glass-panel fade-in-up" style={{ animationDelay: '0.3s' }}>
-                        <h3 style={{ marginBottom: '1.5rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.75rem' }}>
+                        <h3 style={{ marginBottom: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>
                             A New Class of Service
                         </h3>
 
-                        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2rem' }}>
+                        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
                             <div>
                                 <div style={{ textTransform: 'uppercase', letterSpacing: '2px', fontSize: '0.75rem', color: 'var(--color-text-dim)', marginBottom: '1rem' }}>
                                     The App Model (Foundation)

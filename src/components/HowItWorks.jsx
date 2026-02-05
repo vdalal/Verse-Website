@@ -14,7 +14,7 @@ export default function HowItWorks() {
     return (
         <section id="protocol" className="section">
             <div className="container">
-                <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
+                <div style={{ textAlign: 'center', marginBottom: '2rem' }}>
                     <h2 className="text-gradient">How Verse Works</h2>
                     <p style={{ maxWidth: '600px', margin: '0 auto' }}>
                         A protocol that lets any service describe itself, and an AI runtime that renders it anywhere.

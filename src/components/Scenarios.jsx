@@ -45,9 +45,9 @@ export default function Scenarios() {
     return (
         <section id="scenarios" className="section" style={{ background: 'linear-gradient(180deg, rgba(5,5,16,0) 0%, rgba(123,97,255,0.05) 100%)' }}>
             <div className="container">
-                <h2 style={{ textAlign: 'center', marginBottom: '2rem' }}>Unlock New Possibilities</h2>
+                <h2 style={{ textAlign: 'center', marginBottom: '1.5rem' }}>Unlock New Possibilities</h2>
 
-                <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', marginBottom: '2rem', flexWrap: 'wrap' }}>
+                <div style={{ display: 'flex', justifyContent: 'center', gap: '0.75rem', marginBottom: '1.5rem', flexWrap: 'wrap' }}>
                     {scenarios.map((scenario, index) => (
                         <button
                             key={scenario.id}
@@ -59,9 +59,9 @@ export default function Scenarios() {
                     ))}
                 </div>
 
-                <div className="glass-panel" style={{ maxWidth: '800px', margin: '0 auto', minHeight: '300px' }}>
+                <div className="glass-panel" style={{ maxWidth: '800px', margin: '0 auto', minHeight: '250px' }}>
                     <div key={activeTab} className="fade-in-up">
-                        <h3 style={{ fontSize: '2rem', color: 'var(--color-accent)', marginBottom: '1rem' }}>
+                        <h3 style={{ fontSize: '2rem', color: 'var(--color-accent)', marginBottom: '0.75rem' }}>
                             {scenarios[activeTab].title}
                         </h3>
                         <p style={{ fontSize: '1.2rem', marginBottom: '1.5rem', fontStyle: 'italic', color: 'var(--color-text-dim)' }}>

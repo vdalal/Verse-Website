@@ -6,8 +6,8 @@ export default function Footer() {
             <div className="container footer-content">
 
                 <div id="waitlist" style={{ maxWidth: '600px' }}>
-                    <h2 className="fade-in-up" style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>Ready to shape the future?</h2>
-                    <p className="fade-in-up" style={{ marginBottom: '1.5rem', animationDelay: '0.1s' }}>
+                    <h2 className="fade-in-up" style={{ fontSize: '2.5rem', marginBottom: '0.75rem' }}>Ready to shape the future?</h2>
+                    <p className="fade-in-up" style={{ marginBottom: '1rem', animationDelay: '0.1s' }}>
                         We're building the protocol for the next generation of software. Join us.
                     </p>
                     <div className="fade-in-up" style={{ display: 'flex', gap: '1rem', justifyContent: 'center', animationDelay: '0.2s' }}>
