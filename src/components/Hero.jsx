@@ -1,70 +1,72 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 
 export default function Hero() {
+    const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
+
+    useEffect(() => {
+        const handleMouseMove = (e) => {
+            setMousePosition({
+                x: (e.clientX / window.innerWidth) * 20,
+                y: (e.clientY / window.innerHeight) * 20
+            });
+        };
+        window.addEventListener('mousemove', handleMouseMove);
+        return () => window.removeEventListener('mousemove', handleMouseMove);
+    }, []);
+
     return (
-        <section style={{
+        <section className="section" style={{
             minHeight: '100vh',
             display: 'flex',
             alignItems: 'center',
-            paddingTop: 'var(--header-height)',
-            position: 'relative',
-            overflow: 'hidden'
+            overflow: 'hidden',
+            paddingTop: 'calc(var(--header-height) + 2rem)'
         }}>
-            {/* Abstract Background Elements */}
+            {/* Dynamic Background Elements */}
             <div className="animate-float" style={{
                 position: 'absolute',
                 top: '20%',
                 right: '10%',
-                width: '400px',
-                height: '400px',
+                width: '500px',
+                height: '500px',
                 borderRadius: '50%',
-                background: 'radial-gradient(circle, rgba(123,97,255,0.2) 0%, rgba(0,0,0,0) 70%)',
+                background: 'radial-gradient(circle, rgba(123,97,255,0.15) 0%, rgba(0,0,0,0) 70%)',
                 zIndex: -1,
-                pointerEvents: 'none'
+                transform: `translate(${mousePosition.x * -1}px, ${mousePosition.y * -1}px)`
             }} />
             <div className="animate-float" style={{
                 position: 'absolute',
                 bottom: '10%',
-                left: '-5%',
-                width: '600px',
-                height: '600px',
+                left: '-10%',
+                width: '700px',
+                height: '700px',
                 borderRadius: '50%',
                 background: 'radial-gradient(circle, rgba(0,240,255,0.1) 0%, rgba(0,0,0,0) 70%)',
                 animationDelay: '1s',
                 zIndex: -1,
-                pointerEvents: 'none'
+                transform: `translate(${mousePosition.x}px, ${mousePosition.y}px)`
             }} />
 
             <div className="container" style={{ position: 'relative', zIndex: 1 }}>
-                <div style={{ maxWidth: '800px' }}>
-                    <div style={{
-                        display: 'inline-block',
-                        padding: '0.5rem 1rem',
-                        borderRadius: '20px',
-                        background: 'rgba(123, 97, 255, 0.1)',
-                        border: '1px solid rgba(123, 97, 255, 0.2)',
-                        color: 'var(--color-primary)',
-                        fontSize: '0.875rem',
-                        marginBottom: '2rem',
-                        fontWeight: 500
-                    }}>
+                <div style={{ maxWidth: '800px' }} className="fade-in-up">
+                    <div className="hero-badge">
                         The Future of Interface
                     </div>
 
-                    <h1 style={{ marginBottom: '1.5rem', lineHeight: '1.1' }}>
-                        The End of Apps.<br />
-                        <span className="text-gradient">Context-Defined Interfaces.</span>
+                    <h1 style={{ lineHeight: '1.1', marginBottom: '1rem' }}>
+                        The Next Era of Services.<br />
+                        <span className="text-gradient">Intent-Driven. Context-Aware.</span>
                     </h1>
 
-                    <p style={{ fontSize: '1.25rem', maxWidth: '600px', marginBottom: '3rem' }}>
-                        Verse is a protocol for intent-based, ephemeral software. We replace monolithic apps with personalized interfaces generated on the fly, right when you need them.
+                    <p style={{ fontSize: '1.25rem', maxWidth: '600px', marginBottom: '2rem', color: 'var(--color-text-dim)' }}>
+                        Verse is a protocol that enables a new class of software. We empower services to adapt instantly to your intent, delivering efficient outcomes without the friction of monolithic apps.
                     </p>
 
                     <div style={{ display: 'flex', gap: '1rem' }}>
                         <a href="#vision" className="btn btn-primary">
                             Read the Vision
                         </a>
-                        <a href="#demo" className="btn btn-outline">
+                        <a href="#protocol" className="btn btn-outline">
                             View Protocol
                         </a>
                     </div>

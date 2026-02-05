@@ -1,20 +1,12 @@
 import React from 'react';
 
 const Step = ({ number, title, description }) => (
-    <div className="glass-panel" style={{ position: 'relative', overflow: 'hidden' }}>
-        <div style={{
-            position: 'absolute',
-            top: '-20px',
-            right: '-20px',
-            fontSize: '8rem',
-            fontWeight: '800',
-            color: 'rgba(255,255,255,0.03)',
-            lineHeight: 1
-        }}>
+    <div className="glass-panel step-card">
+        <div className="step-number">
             {number}
         </div>
-        <h3 style={{ color: 'var(--color-primary)', marginBottom: '1rem' }}>{title}</h3>
-        <p>{description}</p>
+        <h3 style={{ color: 'var(--color-primary)', marginBottom: '1rem', position: 'relative' }}>{title}</h3>
+        <p style={{ position: 'relative' }}>{description}</p>
     </div>
 );
 
@@ -22,18 +14,14 @@ export default function HowItWorks() {
     return (
         <section id="protocol" className="section">
             <div className="container">
-                <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
+                <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
                     <h2 className="text-gradient">How Verse Works</h2>
                     <p style={{ maxWidth: '600px', margin: '0 auto' }}>
                         A protocol that lets any service describe itself, and an AI runtime that renders it anywhere.
                     </p>
                 </div>
 
-                <div style={{
-                    display: 'grid',
-                    gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
-                    gap: '2rem'
-                }}>
+                <div className="grid-cols-auto">
                     <Step
                         number="01"
                         title="Express Intent"
