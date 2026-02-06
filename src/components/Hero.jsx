@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import GenerativeCanvas from './GenerativeCanvas';
 
 export default function Hero() {
     const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
@@ -20,32 +21,10 @@ export default function Hero() {
             display: 'flex',
             alignItems: 'center',
             overflow: 'hidden',
-            paddingTop: 'calc(var(--header-height) + 1rem)'
+            paddingTop: 'calc(var(--header-height) + 1rem)',
+            position: 'relative'
         }}>
-            {/* Dynamic Background Elements */}
-            <div className="animate-float" style={{
-                position: 'absolute',
-                top: '20%',
-                right: '10%',
-                width: '500px',
-                height: '500px',
-                borderRadius: '50%',
-                background: 'radial-gradient(circle, rgba(123,97,255,0.15) 0%, rgba(0,0,0,0) 70%)',
-                zIndex: -1,
-                transform: `translate(${mousePosition.x * -1}px, ${mousePosition.y * -1}px)`
-            }} />
-            <div className="animate-float" style={{
-                position: 'absolute',
-                bottom: '10%',
-                left: '-10%',
-                width: '700px',
-                height: '700px',
-                borderRadius: '50%',
-                background: 'radial-gradient(circle, rgba(0,240,255,0.1) 0%, rgba(0,0,0,0) 70%)',
-                animationDelay: '1s',
-                zIndex: -1,
-                transform: `translate(${mousePosition.x}px, ${mousePosition.y}px)`
-            }} />
+            <GenerativeCanvas />
 
             <div className="container" style={{ position: 'relative', zIndex: 1 }}>
                 <div style={{ maxWidth: '800px' }} className="fade-in-up">
